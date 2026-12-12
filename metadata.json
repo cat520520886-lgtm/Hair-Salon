@@ -1,0 +1,6 @@
+{
+  "name": "Hair Salon Sakura 3D",
+  "description": "Interactive 3D Japanese hair salon storefront, crosswalk street scene, and interior spatial showcase with day/dusk/night lighting and Japanese salon phrase audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
